@@ -49,7 +49,7 @@ My core focus is software quality, risk-based testing, API validation and test a
 | [Picturix](https://morozhenko.com/px/gh) | Local photo and video organization and exact duplicate detection | .NET 10, Avalonia, Native AOT |
 | [RepoTicker](https://morozhenko.com/rk/gh) | Repository status and GitHub Actions monitoring | Rust, Tauri 2, Git |
 | [CFVigil](https://morozhenko.com/cf/gh) | Cloudflare Workers and Pages deployment monitoring | Rust, Tauri 2, Cloudflare API |
-| [rQuickShare](https://morozhenko.com/qs/gh) | Nearby file and message sharing for Linux | Rust, GTK4, Quick Share |
+| [rQuickShare Native](https://morozhenko.com/qs/gh) | Nearby file and message sharing for Linux | Rust, GTK4, Quick Share |
 | [BannerMatch](https://morozhenko.com/bm/gh) | Turn-based medieval tactical duels | Unity, C#, deterministic simulation |
 | [Chroma Bankshot](https://morozhenko.com/cb/gh) | Precision physics-based ricochet puzzle game | React, TypeScript, Vite, Capacitor |
 | [ArcVault](https://morozhenko.com/av/gh) | Local-first backup and offline recovery for GitHub repositories and local projects | C#, .NET, Avalonia, C++ |
