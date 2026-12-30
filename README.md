@@ -49,7 +49,7 @@ My core focus is software quality, risk-based testing, API validation and test a
 | [Picturix](https://morozhenko.com/px/gh) | Local photo and video organization and exact duplicate detection | .NET 10, Avalonia, Native AOT |
 | [RepoTicker](https://morozhenko.com/rk/gh) | Monitor Git repositories, GitHub Actions and self-hosted runners from your desktop tray | Rust, Tauri 2, Git |
 | [CFVigil](https://morozhenko.com/cf/gh) | Track Cloudflare Workers and Pages deployments, failures and incident signals | Rust, Tauri 2, Cloudflare API |
-| [rQuickShare Native](https://morozhenko.com/qs/gh) | Share files, photos and text with nearby devices using Quick Share | Rust, GTK4, Quick Share |
+| [rQuickShare Native](https://morozhenko.com/qs/gh) | Share files, photos and text with nearby devices | Rust, GTK4, Quick Share |
 | [BannerMatch](https://morozhenko.com/bm/gh) | Turn-based medieval tactical duels | Unity, C#, deterministic simulation |
 | [Chroma Bankshot](https://morozhenko.com/cb/gh) | Precision physics-based ricochet puzzle game | React, TypeScript, Vite, Capacitor |
 | [ArcVault](https://morozhenko.com/av/gh) | Local-first backup and offline recovery for GitHub repositories and local projects | C#, .NET, Avalonia, C++ |
@@ -60,7 +60,7 @@ My core focus is software quality, risk-based testing, API validation and test a
 | :--- | :--- | :--- |
 | [Epops](https://github.com/morozhenko-apps/Epops) | Talk to your ChatGPT Dot through Telegram, share photos and receive notifications | TypeScript, Cloudflare Workers, D1, MCP Events |
 | [TeyvatMCP](https://github.com/morozhenko-apps/TeyvatMCP) | Explore your Genshin Impact characters, builds, teams and progress with ChatGPT | TypeScript, Cloudflare Workers, MCP |
-| [NativePair](https://github.com/morozhenko-apps/NativePair) | Connect phones to your computer using native Bluetooth capabilities (pre-alpha) | Rust, BlueZ, D-Bus |
+| [NativePair](https://github.com/morozhenko-apps/NativePair) | Connect phones to your computer using native Bluetooth capabilities | Rust, BlueZ, D-Bus |
 | [Socks Shopping Store](https://github.com/morozhenko-apps/SocksShoppingStore) | QA portfolio: automated UI, API, performance and security testing | C#, ASP.NET Core, NUnit, Selenium, k6, ZAP, Allure |
 | Proteus | Telegram moderation bot with configurable automation rules | TypeScript, Telegram Bot API, Cloudflare Workers |
 | [2VRTX](https://2vrtx.com/) | Client website for an architectural visualization and animation studio | Astro, TypeScript, Tailwind CSS |
