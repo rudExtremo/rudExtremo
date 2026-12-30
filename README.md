@@ -47,9 +47,9 @@ My core focus is software quality, risk-based testing, API validation and test a
 | [Retelingo](https://morozhenko.com/rt/gh) | Offline vocabulary learning, pronunciation and spaced repetition | Flutter, Dart, Riverpod, SQLite, FSRS |
 | [To-Do List Offline](https://morozhenko.com/td/gh) | Offline task planning, recurring tasks and reminders | Flutter, Dart, Riverpod, SQLite |
 | [Picturix](https://morozhenko.com/px/gh) | Local photo and video organization and exact duplicate detection | .NET 10, Avalonia, Native AOT |
-| [RepoTicker](https://morozhenko.com/rk/gh) | Repository status and GitHub Actions monitoring | Rust, Tauri 2, Git |
-| [CFVigil](https://morozhenko.com/cf/gh) | Cloudflare Workers and Pages deployment monitoring | Rust, Tauri 2, Cloudflare API |
-| [rQuickShare Native](https://morozhenko.com/qs/gh) | Nearby file and message sharing for Linux | Rust, GTK4, Quick Share |
+| [RepoTicker](https://morozhenko.com/rk/gh) | Monitor Git repositories, GitHub Actions and self-hosted runners from your desktop tray | Rust, Tauri 2, Git |
+| [CFVigil](https://morozhenko.com/cf/gh) | Track Cloudflare Workers and Pages deployments, failures and incident signals | Rust, Tauri 2, Cloudflare API |
+| [rQuickShare Native](https://morozhenko.com/qs/gh) | Share files, photos and text between Linux and Android using Quick Share | Rust, GTK4, Quick Share |
 | [BannerMatch](https://morozhenko.com/bm/gh) | Turn-based medieval tactical duels | Unity, C#, deterministic simulation |
 | [Chroma Bankshot](https://morozhenko.com/cb/gh) | Precision physics-based ricochet puzzle game | React, TypeScript, Vite, Capacitor |
 | [ArcVault](https://morozhenko.com/av/gh) | Local-first backup and offline recovery for GitHub repositories and local projects | C#, .NET, Avalonia, C++ |
@@ -58,9 +58,10 @@ My core focus is software quality, risk-based testing, API validation and test a
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| [Epops](https://github.com/morozhenko-apps/Epops) | Self-hosted bridge between a private Telegram chat and ChatGPT Dot | TypeScript, Cloudflare Workers, D1, MCP Events |
-| [TeyvatMCP](https://github.com/morozhenko-apps/TeyvatMCP) | Connect your Genshin Impact account to ChatGPT for character, build and exploration advice | TypeScript, Cloudflare Workers, MCP |
-| [Socks Shopping Store](https://github.com/morozhenko-apps/SocksShoppingStore) | QA engineering showcase: automated, performance and security testing | C#, ASP.NET Core, NUnit, Selenium, k6, ZAP, Allure |
+| [Epops](https://github.com/morozhenko-apps/Epops) | Talk to your ChatGPT Dot through Telegram, share photos and receive notifications | TypeScript, Cloudflare Workers, D1, MCP Events |
+| [TeyvatMCP](https://github.com/morozhenko-apps/TeyvatMCP) | Explore your Genshin Impact characters, builds, teams and progress with ChatGPT | TypeScript, Cloudflare Workers, MCP |
+| [NativePair](https://github.com/morozhenko-apps/NativePair) | Native Bluetooth phone integration for Linux, Android and iPhone (pre-alpha) | Rust, BlueZ, D-Bus |
+| [Socks Shopping Store](https://github.com/morozhenko-apps/SocksShoppingStore) | QA portfolio: automated UI, API, performance and security testing | C#, ASP.NET Core, NUnit, Selenium, k6, ZAP, Allure |
 | Proteus | Telegram moderation bot with configurable automation rules | TypeScript, Telegram Bot API, Cloudflare Workers |
 | [2VRTX](https://2vrtx.com/) | Client website for an architectural visualization and animation studio | Astro, TypeScript, Tailwind CSS |
 
