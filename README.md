@@ -59,6 +59,7 @@ My core focus is software quality, risk-based testing, API validation and test a
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | [Epops](https://github.com/morozhenko-apps/Epops) | Self-hosted bridge between a private Telegram chat and ChatGPT Dot | TypeScript, Cloudflare Workers, D1, MCP Events |
+| [TeyvatMCP](https://github.com/morozhenko-apps/TeyvatMCP) | Connect your Genshin Impact account to ChatGPT for character, build and exploration advice | TypeScript, Cloudflare Workers, MCP |
 | [Socks Shopping Store](https://github.com/morozhenko-apps/SocksShoppingStore) | QA engineering showcase: automated, performance and security testing | C#, ASP.NET Core, NUnit, Selenium, k6, ZAP, Allure |
 | Proteus | Telegram moderation bot with configurable automation rules | TypeScript, Telegram Bot API, Cloudflare Workers |
 | [2VRTX](https://2vrtx.com/) | Client website for an architectural visualization and animation studio | Astro, TypeScript, Tailwind CSS |
